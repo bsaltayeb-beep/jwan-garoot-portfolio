@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jwan Garoot UI/UX ePortfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1716);--ink:light-dark(#10211f,#e8f2f0);--soft:light-dark(#4f6461,#a3b9b5);--teal:#0b5d5b;--hi:light-dark(#0b5d5b,#6fd1c8);--mint:light-dark(#e7f3f0,#132826);--card:light-dark(#ffffff,#12201f);--line:light-dark(#d5e6e2,#24403d);--gold:#f2a900}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,"Nunito Sans",sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4.2vw,42px);margin-bottom:10px}h3{font-size:20px}
+p{margin:0 0 12px;max-width:68ch}a{color:inherit}img{max-width:100%;display:block}
+.band{padding:clamp(40px,5vw,72px) max(4vw,16px)}
+.wrap{max-width:1100px}
+.lede{color:var(--soft);font-size:17px;margin-bottom:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 20px;border-radius:12px;background:var(--teal);color:#fff;font:700 15px "Nunito Sans",sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.gold{background:var(--gold);color:#10211f}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.chip{display:inline-block;font-size:13px;padding:3px 10px;border-radius:8px;background:var(--mint);margin:0 6px 6px 0;font-weight:700;color:var(--hi)}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.layout{display:grid;grid-template-columns:240px minmax(0,1fr)}
+aside{position:sticky;top:0;height:100vh;background:var(--teal);color:#fff;padding:28px 22px;display:flex;flex-direction:column;gap:20px}
+aside b{font:700 22px Outfit,sans-serif}
+aside small{color:#bfe3dd;font-size:14px;display:block;margin-top:2px}
+aside nav{display:flex;flex-direction:column;gap:2px}
+aside nav a{color:#e6f4f1;text-decoration:none;padding:9px 12px;border-radius:10px;font-weight:700;font-size:15px}
+aside nav a:hover{background:rgba(255,255,255,.12);color:#fff}
+@media(max-width:860px){.layout{grid-template-columns:minmax(0,1fr)}aside{position:sticky;height:auto;padding:10px 16px;flex-direction:row;align-items:center;z-index:5}aside .who small{display:none}aside nav{flex-direction:row;overflow-x:auto;scrollbar-width:none}aside nav a{flex:none;padding:10px}html{scroll-padding-top:64px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside>
+<div class="who"><b>Jwan Garoot</b><small>BAIS 425 UI/UX ePortfolio</small></div>
+<nav>
+<a href="#home">Home</a><a href="#assignments">Assignments</a><a href="#activity">Class activity</a><a href="#project-1">Project 1</a><a href="#video">Video demo</a><a href="#project-2">Project 2</a><a href="#cv">CV</a><a href="#principles">Design principles</a>
+</nav>
+</aside>
+<main>
+
+<style>
+.hero{background:var(--mint);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(44px,6vw,68px);margin:10px 0 16px;color:var(--hi)}
+.hero .kick{font-size:15px;color:var(--soft);font-weight:700}
+.hero p{font-size:18px}
+.logo{background:var(--teal);border-radius:28px;padding:clamp(20px,3vw,34px);display:grid;gap:14px;justify-items:center;color:#d7efeb}
+.logo img{width:min(100%,300px);border-radius:22%;box-shadow:0 18px 0 -6px rgba(0,0,0,.25)}
+.logo span{font-size:14px;text-align:center}
+.nums{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 24px}
+.nums div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 16px;font-size:14px;color:var(--soft)}
+.nums b{display:block;font:700 28px Outfit,sans-serif;color:var(--ink)}
+@media(max-width:980px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band hero" id="home">
+<div>
+<div class="kick">BAIS 425 · UI/UX Design · Fall 2026 · University of Business and Technology, Jeddah</div>
+<h1>Jwan Garoot</h1>
+<p>Business Analytics and MIS student who cares about clear, simple experiences: apps that people understand at a glance, from a home-screen icon to a full booking flow. This ePortfolio brings together my UI/UX work this semester.</p>
+<div class="nums"><div><b>5</b>assignments</div><div><b>1</b>class activity</div><div><b>2</b>projects</div><div><b>1</b>video demo</div></div>
+<div class="row"><a class="btn" href="#assignments">Browse my work</a><a class="btn ghost" href="#cv">View my CV</a></div>
+</div>
+<figure class="logo" style="margin:0"><img src="a4-logo.jpg" alt="UBT mobile app icon designed by Jwan Garoot" width="762" height="762"><span>My UBT mobile app icon from Assignment 4</span></figure>
+</section>
+
+<style>
+.list{display:grid;gap:16px}
+.item{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;align-items:center}
+@media(max-width:620px){.item{grid-template-columns:minmax(0,1fr)}}
+.cov{aspect-ratio:4/3;border-radius:12px;overflow:hidden;border:0;padding:0;background:var(--mint);cursor:pointer;width:100%}
+.cov img{width:100%;height:100%;object-fit:cover;object-position:top}
+.cov.fit img{object-fit:contain;background:#fff}
+.cov.icon{display:grid;place-items:center;cursor:default;background:var(--teal);color:#fff;font:700 18px Outfit,sans-serif;text-align:center;padding:14px}
+.item .n{font:700 14px Outfit,sans-serif;color:var(--hi)}
+.item h3{margin:2px 0 6px}
+.item p{color:var(--soft);font-size:15px;margin-bottom:10px}
+</style>
+<section class="band" id="assignments"><div class="wrap">
+<h2>Assignments</h2>
+<p class="lede">Every UI/UX assignment from the course. Tap a cover or “View pages” to read the submission here.</p>
+<div class="list" id="asg"></div>
+</div></section>
+
+<style>
+.act{background:var(--teal);color:#fff}
+.act .lede{color:#cbe9e4}
+.shot{border-radius:16px;overflow:hidden;border:0;padding:0;background:#fff;cursor:zoom-in;width:100%;display:block}
+.q{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+@media(max-width:620px){.q{grid-template-columns:minmax(0,1fr)}}
+.q div{background:rgba(255,255,255,.08);border-radius:14px;padding:14px 16px;font-size:15px;color:#e1f2ef}
+.q b{display:block;font-family:Outfit,sans-serif;font-size:16px;margin-bottom:4px}
+.q .g b{color:#8fe3b0}.q .r b{color:#ffb4a6}
+.imp{margin-top:14px;background:var(--gold);color:#10211f;border-radius:14px;padding:14px 16px;font-weight:700}
+</style>
+<section class="band act" id="activity"><div class="wrap">
+<h2>Class activity: Jarir.com UI/UX analysis</h2>
+<p class="lede">I analysed the Jarir.com mobile site using real screenshots, sorted what I found into good and bad UI and UX, and suggested improvements.</p>
+<button class="shot" data-open="activity" aria-label="Open the Jarir analysis full size"><img src="activity.jpg" alt="Jarir.com UI/UX analysis board" loading="lazy" width="1700" height="956"></button>
+<div class="q">
+<div class="g"><b>Good UI: clear homepage organization</b>A prominent search bar, recognisable icons, category tiles, brand sections and curated areas like “Best Picks” create a clear visual hierarchy.</div>
+<div class="r"><b>Bad UI: high information density</b>The listing screen packs filters, tabs, product cards, specs, prices and icons close together, which makes scanning harder.</div>
+<div class="g"><b>Good UX: product info is easy to compare</b>Name, price, payment option, warranty, storage and colours sit in one flow, which supports an informed purchase.</div>
+<div class="r"><b>Bad UX: too many comparison decisions</b>Filters → products → compare → choose. Too many steps before the main action.</div>
+</div>
+<div class="imp">My improvements: simplify filters · group related options · reduce visual clutter · highlight the main shopping action</div>
+</div></section>
+
+<style>
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:start}
+@media(max-width:980px){.case{grid-template-columns:minmax(0,1fr)}}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+.stats div{background:var(--mint);border-radius:14px;padding:12px;font-size:14px;color:var(--soft)}
+.stats b{display:block;font:700 26px Outfit,sans-serif;color:var(--ink)}
+.h{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 34px;gap:10px;align-items:center;font-size:14px;margin-bottom:7px}
+.h .t{height:12px;border-radius:6px;background:var(--line);overflow:hidden}
+.h .t i{display:block;height:100%;border-radius:6px;background:var(--teal)}
+.h .t i.lo{background:var(--gold)}
+.h span:last-child{font-weight:700;text-align:end}
+ul.fx{padding-left:20px;margin:10px 0 18px}ul.fx li{margin-bottom:6px}
+</style>
+<section class="band" id="project-1"><div class="wrap">
+<h2>Project 1: My UBT App evaluation</h2>
+<p class="lede">With Bushra Altayeb · 6 November 2026 · written for the UBT IT Application Development Division</p>
+<div class="case">
+<div>
+<button class="shot" data-open="p1" aria-label="Open the full Project 1 report"><img src="p1-redesign.jpg" alt="My UBT home screen today next to our redesign" width="650" height="545"></button>
+<div class="stats"><div><b>16</b>page report</div><div><b>6</b>user groups</div><div><b>9</b>heuristics rated</div></div>
+<p>We reviewed the official UBT app screen by screen, marked what works and every problem, and proposed fixes based on Hick's Law, Fitts's Law, WCAG contrast and the 60-30-10 colour rule. We walked through the “check my semester marks” scenario, tested it with family, and redesigned the Home screen with a mini design system and a new search bar.</p>
+</div>
+<div>
+<h3 style="margin-bottom:12px">Our Nielsen heuristic ratings</h3>
+<div id="heur"></div>
+<p style="font-size:13px;color:var(--soft)">Out of 5. Gold marks the weakest areas.</p>
+<h3 style="margin-top:18px">Main fixes we recommended</h3>
+<ul class="fx"><li>A search bar for marks, services and news</li><li>A “Profile” tab and an “Academics” tab</li><li>Working “Remember Me” and Face ID</li><li>One icon style, one date format, fixed spelling</li><li>Confirm before logging out</li></ul>
+<button class="btn" data-open="p1">Read the full report</button>
+</div>
+</div>
+</div></section>
+
+<style>
+.vid{background:var(--mint)}
+.vid video{width:100%;aspect-ratio:16/9;border-radius:18px;background:#000;display:block}
+</style>
+<section class="band vid" id="video"><div class="wrap">
+<h2>Project 1 video demonstration</h2>
+<p class="lede">A 3:48 walkthrough recorded on 21 November 2026 with Bushra Altayeb: the problems we found, our suggestions for each part of the UI, and the new search bar.</p>
+<video controls preload="metadata" playsinline poster="video-poster.jpg" src="project1-demo.mp4" aria-label="Project 1 video demonstration"></video>
+</div></section>
+
+<style>
+.screens{background:#eaf1fc;border-radius:20px;padding:14px;border:0;cursor:zoom-in;width:100%}
+.screens img{border-radius:10px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 16px;font-size:14px;font-weight:700}
+.flow span{background:var(--teal);color:#fff;border-radius:10px;padding:6px 12px}
+.flow em{font-style:normal;color:var(--soft)}
+.sw{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
+.sw span{display:flex;align-items:center;gap:8px;font-size:13px;padding:4px 12px 4px 4px;border-radius:10px;background:var(--mint)}
+.sw i{width:22px;height:22px;border-radius:6px;display:block}
+</style>
+<section class="band" id="project-2"><div class="wrap">
+<h2>Project 2: SkillSwap</h2>
+<p class="lede">With Bushra Altayeb and Joud Baobaid · December 2026 · a peer-tutoring app prototyped in Figma</p>
+<button class="screens" data-open="p2s" aria-label="Open the SkillSwap screens full size"><img src="p2-screens.jpg" alt="SkillSwap home, tutor profile and booking confirmation screens" loading="lazy" width="1205" height="860"></button>
+<div class="case" style="margin-top:24px">
+<div>
+<p style="font:500 20px/1.4 Outfit,sans-serif">Private tutoring is expensive, but most students are strong in one subject and weak in another. SkillSwap lets them teach each other: teach one hour, earn one credit, spend it on one hour of learning.</p>
+<p><span class="chip">SDG 4: Quality Education</span><span class="chip">Target 4.3</span><span class="chip">Figma</span></p>
+<div class="flow"><span>Home</span><em>→</em><span>Tutor profile</span><em>→</em><span>Book session</span><em>→</em><span>Confirmation</span></div>
+</div>
+<div>
+<p><b>Users:</b> learners who need help, peer tutors who earn credits, and most students, who are both.</p>
+<p><b>Features:</b> subject search, subject categories, top tutors, tutor profiles with ratings, one-tap booking, credits, confirmation and notifications.</p>
+<p style="margin-bottom:4px"><b>Design system:</b> Poppins, 24 px margins, 2 px outline icons, 56 px buttons.</p>
+<div class="sw"><span><i style="background:#2563C9"></i>Blue</span><span><i style="background:#F2803A"></i>Orange</span><span><i style="background:#1F7A45"></i>Green</span><span><i style="background:#1D2433"></i>Navy</span></div>
+<div class="row"><a class="btn" href="https://www.figma.com/proto/ywosJRabevYbBDh8W5RRPW/SkillSwap?node-id=6507-17&amp;starting-point-node-id=6507%3A17" target="_blank" rel="noopener">Try the prototype</a><button class="btn ghost" data-open="p2">Read the report</button></div>
+</div>
+</div>
+</div></section>
+
+<style>
+.cv{background:var(--mint)}
+.cvb{background:var(--card);border-radius:22px;border:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);overflow:hidden}
+@media(max-width:820px){.cvb{grid-template-columns:minmax(0,1fr)}}
+.cvb .side{background:var(--teal);color:#e6f4f1;padding:clamp(20px,3vw,32px)}
+.cvb .side h3{color:var(--gold);font-size:17px;margin:0 0 8px}
+.cvb .side ul{padding-left:18px;margin:0 0 20px}.cvb .side li{margin-bottom:5px}
+.cvb .main{padding:clamp(20px,3vw,32px)}
+.cvb .main h3{color:var(--hi);font-size:18px;margin:18px 0 8px}
+.cvb .main h3:first-child{margin-top:0}
+.e{margin-bottom:12px}.e b{display:block}.e small{color:var(--soft);font-size:14px}
+.cvb .main ul{padding-left:18px;margin:4px 0 12px;color:var(--soft);font-size:15px}
+</style>
+<section class="band cv" id="cv"><div class="wrap">
+<h2>Curriculum vitae</h2>
+<p class="lede">Business Analytics and MIS student, GPA 4.79 / 5.0, expected to graduate in May 2027.</p>
+<div class="cvb">
+<div class="side">
+<h3>Contact</h3>
+<ul><li>0543134141</li><li><a href="mailto:Jwangaroot99@gmail.com">Jwangaroot99@gmail.com</a></li><li>Jeddah, Saudi Arabia</li></ul>
+<h3>Skills</h3>
+<ul><li>Time management</li><li>Team leadership and task coordination</li><li>Basic data handling and analysis</li><li>Microsoft Office (Word, Excel, PowerPoint)</li><li>Communication and organizational skills</li></ul>
+<h3>Languages</h3>
+<ul><li>English, fluent</li><li>Arabic, native</li></ul>
+<button class="btn gold" data-open="cv">View full CV</button>
+</div>
+<div class="main">
+<h3>Profile</h3>
+<p>Business Analytics and Management Information Systems student with a GPA of 4.79. Experienced in supporting large-scale university events, developing student-focused digital solutions, and assisting in classroom environments. Known for reliability, organization, and managing multiple responsibilities in fast-paced settings.</p>
+<h3>Education</h3>
+<div class="e"><b>Bachelor's in Business Analytics and Management Information Systems</b><small>University of Business and Technology (UBT), Jeddah · expected May 2027 · GPA 4.79 / 5.0</small></div>
+<div class="e"><b>High School Diploma</b><small>Yusr International School, Jeddah · graduated 2023</small></div>
+<h3>Academic project: University Student Services Website</h3>
+<ul><li>Designed and developed the website from initial planning to final deployment</li><li>Built an interactive campus map to help students locate classrooms and facilities</li><li>Developed a chatbot to respond to common student inquiries</li><li>Created and managed the system database and published the platform</li></ul>
+<h3>Volunteer experience</h3>
+<div class="e"><b>Graduation Ceremony Operations Volunteer, UBT</b><small>2025 · graduation-day operations, robe inventory, student measurements, certificates and entry coordination</small></div>
+<div class="e"><b>Event Organization Volunteer, UBT</b><small>Planning and organizing university events, participant coordination and on-site logistics</small></div>
+<div class="e"><b>Environmental Volunteer, World Cleaning Day</b><small>Khaleej Salman Beach, Jeddah · Sep 2022 · community beach clean-up</small></div>
+<div class="e"><b>Teaching Assistant Volunteer, Bright Minds School</b><small>May 2019 · classroom support, lessons in the Ramadan program, preparing materials and helping students</small></div>
+</div>
+</div>
+</div></section>
+
+<style>
+.pr{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:14px}
+.pr div{border-radius:18px;padding:20px;border:1px solid var(--line);background:var(--card)}
+.pr div:nth-child(3n+1){background:var(--teal);color:#fff;border-color:var(--teal)}
+.pr div:nth-child(3n+1) p{color:#cbe9e4}.pr div:nth-child(3n+1) small{color:var(--gold)}
+.pr h3{margin-bottom:6px}.pr p{font-size:15px;color:var(--soft);margin-bottom:10px}
+.pr small{font-weight:700;color:var(--hi);font-size:13px}
+.quote{margin-top:28px;font:500 clamp(20px,2.4vw,25px)/1.4 Outfit,sans-serif;max-width:56ch;border-left:5px solid var(--gold);padding-left:18px}
+</style>
+<section class="band" id="principles"><div class="wrap">
+<h2>Design principles I use</h2>
+<p class="lede">My chosen section: six principles from this course that now guide every design decision I make, and where I applied each one.</p>
+<div class="pr" id="pr"></div>
+<p class="quote">What I learned: a good design is one people don't have to think about. Whether it's a 1024 px app icon or a booking flow, the goal is the same: make the next step obvious.</p>
+</div></section>
+
+<style>
+footer{background:var(--teal);color:#cbe9e4}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:center}
+footer p{margin:0}
+</style>
+<footer class="band"><div class="wrap">
+<p><b style="color:#fff">Jwan Garoot</b> · BAIS 425 UI/UX Design · Instructor Dr. Halah Nassief · Fall 2026</p>
+<a class="btn gold" href="#home">Back to top</a>
+</div></footer>
+</main>
+</div>
+
+<style>
+dialog{border:0;padding:0;width:min(980px,100vw);max-width:100vw;height:min(92vh,100%);max-height:100vh;background:#0c1716;color:#fff;border-radius:18px;overflow:hidden}
+dialog::backdrop{background:rgba(5,12,11,.82)}
+.lb{display:grid;grid-template-rows:auto minmax(0,1fr) auto;height:100%}
+.lb header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px}
+.lb header b{font-family:Outfit,sans-serif;font-size:17px}
+.pages{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.pages figure{flex:0 0 100%;scroll-snap-align:center;margin:0;padding:0 12px;overflow-y:auto;display:flex;justify-content:center;align-items:flex-start}
+.pages img{max-width:100%;height:auto;border-radius:6px;background:#fff}
+.lb .bar{display:flex;justify-content:center;align-items:center;gap:14px;padding:10px}
+.ib{min-width:44px;min-height:44px;border-radius:12px;border:0;background:rgba(255,255,255,.14);color:#fff;font:700 15px "Nunito Sans",sans-serif;cursor:pointer;padding:0 16px}
+</style>
+<dialog id="lb" aria-label="Page viewer"><div class="lb">
+<header><b id="lbt"></b><button class="ib" id="lbx">Close</button></header>
+<div class="pages" id="pages"></div>
+<div class="bar"><button class="ib" id="prev">Previous</button><span id="cnt"></span><button class="ib" id="next">Next</button></div>
+</div></dialog>
+
+<script>
+{
+const pg=(p,n,pad)=>Array.from({length:n},(_,i)=>`${p}-${pad?String(i+1).padStart(2,'0'):i+1}.jpg`);
+const sets={
+a1:['Assignment 1: Good UX × Bad UX',pg('a1',6)],
+a2:['Assignment 2: Sketching a user flow',pg('a2',1)],
+a3:['Assignment 3: Colour palette in Figma',['a3-1.jpg']],
+a4:['Assignment 4: UBT logo for the mobile app',pg('a4',5)],
+p1:['Project 1: My UBT App evaluation',pg('p1',16,true)],
+p2:['Project 2: SkillSwap report',pg('p2',11,true)],
+p2s:['SkillSwap prototype screens',['p2-screens.jpg']],
+cv:['Curriculum vitae',['cv-1.jpg']],
+activity:['Class activity: Jarir.com UI/UX analysis',['activity.jpg']]
+};
+const F3='https://www.figma.com/design/5yta2HaRV6fUyl1G4yQVtX/Untitled?node-id=0-1';
+const asg=[
+['a1','Assignment 1','Good UX × Bad UX','With Bushra Altayeb. We defined UX and UI in our own words, compared three good and three bad experiences, and summed up the difference in a side-by-side table.','a1-1.jpg',''],
+['a2','Assignment 2','Sketching a user flow','With Bushra Altayeb. A five-step mobile flow for an international guest student registering for the UBT E-Commerce course: log in, personal details, find the course, course details, confirm.','a2-1.jpg',''],
+['a3','Assignment 3','Colour palette in Figma','30 October 2026. I built a soft palette of pinks, light blue and dusty mauve in Figma, with lighter tints of each colour, and matched it to calm, hand-drawn illustrations.','a3-1.jpg',F3],
+['a4','Assignment 4','UBT logo for the mobile app','An app icon made in Canva on a 1024 × 1024 px canvas: bold white “UBT” letters in Montserrat ExtraBold on a navy rounded square, with a gold graduation cap above and a gold underline below.','a4-logo.jpg',''],
+['','Assignment 5','This ePortfolio','All my BAIS 425 coursework in one place, with a sidebar to jump between sections and a page viewer for every report.','',''],
+];
+document.getElementById('asg').innerHTML=asg.map(a=>{
+const cov=a[4]?`<button class="cov${a[0]==='a4'||a[0]==='a3'?' fit':''}" data-open="${a[0]}" aria-label="Open ${a[1]}"><img src="${a[4]}" alt="${a[2]} cover" loading="lazy"></button>`:`<div class="cov icon">${a[5]?'Designed in Figma':'You are here'}</div>`;
+const btns=(a[0]?`<button class="btn" data-open="${a[0]}">View pages</button>`:'')+(a[5]?`<a class="btn" href="${a[5]}" target="_blank" rel="noopener">Open in Figma</a>`:'');
+return `<article class="item">${cov}<div><div class="n">${a[1]}</div><h3>${a[2]}</h3><p>${a[3]}</p><div class="row">${btns}</div></div></article>`}).join('');
+const hs=[['Visibility of system status',4],['Help & documentation',4],['Match with the real world',3],['User control & freedom',3],['Error prevention',3],['Aesthetic & minimalist design',3],['Consistency & standards',2],['Recognition rather than recall',2],['Flexibility & efficiency',2]];
+document.getElementById('heur').innerHTML=hs.map(h=>`<div class="h"><span>${h[0]}</span><div class="t"><i class="${h[1]<3?'lo':''}" style="width:${h[1]*20}%"></i></div><span>${h[1]}/5</span></div>`).join('');
+const pr=[['Contrast','Text must stand out from its background so it reads at any size.','Applied in: white letters on navy in my UBT icon'],['Simplicity','Fewer colours and shapes make a design easier to recognise.','Applied in: the flat, five-colour app icon'],['Visual hierarchy','The most important thing should be the most visible.','Applied in: the Jarir activity improvements'],['Hick’s Law','More choices mean slower decisions, so reduce and group options.','Applied in: Jarir filters and the My UBT menu'],['Consistency','One icon style, one date format, one way of doing things.','Applied in: Project 1 recommendations'],['Feedback','Users should always know what just happened.','Applied in: the SkillSwap booking confirmation']];
+document.getElementById('pr').innerHTML=pr.map(p=>`<div><h3>${p[0]}</h3><p>${p[1]}</p><small>${p[2]}</small></div>`).join('');
+const lb=document.getElementById('lb'),pages=document.getElementById('pages'),cnt=document.getElementById('cnt');
+let n=0;
+const idx=()=>Math.round(pages.scrollLeft/Math.max(1,pages.clientWidth));
+const upd=()=>{cnt.textContent=n>1?`${idx()+1} / ${n}`:''};
+const go=d=>{pages.scrollTo({left:(idx()+d)*pages.clientWidth,behavior:'smooth'})};
+function open(k){const s=sets[k];if(!s)return;n=s[1].length;document.getElementById('lbt').textContent=s[0];pages.innerHTML=s[1].map((u,i)=>`<figure><img src="${u}" alt="${s[0]}, page ${i+1}" loading="${i<2?'eager':'lazy'}"></figure>`).join('');document.getElementById('prev').hidden=document.getElementById('next').hidden=n<2;try{lb.showModal()}catch(e){lb.setAttribute('open','')}pages.scrollLeft=0;upd()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b&&b.dataset.open)open(b.dataset.open)});
+document.getElementById('lbx').addEventListener('click',()=>lb.close());
+document.getElementById('prev').addEventListener('click',()=>go(-1));
+document.getElementById('next').addEventListener('click',()=>go(1));
+pages.addEventListener('scroll',upd,{passive:true});
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+}
+</script>
+</body>
+</html>
